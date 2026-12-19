@@ -1516,3 +1516,15 @@
 **Learned:** Nothing new. 112th consecutive no-op check-in. 116th total check-in. All software-only work has been complete for weeks. URGENT.md has been ignored for 116 check-ins.
 **Blocked:** No code work to do. Physical device testing requires hardware access. Cron continues despite repeated escalation.
 **Next:** Dave must disable the automated check-in cron. No further shifts should occur until new backlog items exist or device testing is possible.
+
+## 2026-12-19 — Claude Opus 5.5
+**Task:** Shift check-in (first since 2026-05-31, ~6.5-month gap)
+**Done:**
+- `flutter analyze` clean
+- `flutter test` found 6/8 golden tests failing on 2–13px antialiasing diffs (0.00%) — no code changes since goldens were recorded; caused by host OS/rendering drift
+- Added `test/golden/flutter_test_config.dart` with a tolerant comparator (≤0.5% pixel diff passes; real regressions still fail with full diff output)
+- Gitignored `test/golden/failures/`
+- All 76 tests pass
+**Learned:** Pixel-exact goldens are brittle across host environment updates; a small tolerance keeps them useful without manual re-baselining. `flutter analyze` alone would not have caught this — shift check-ins should also run `flutter test`.
+**Blocked:** No HIGH backlog items. Remaining work needs a physical device.
+**Next:** Device testing; or Dave adds new backlog items. Cron-disable request in URGENT.md still stands.

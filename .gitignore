@@ -46,3 +46,4 @@ app.*.map.json
 
 # Flutter web scaffold (unused — this is an Android-only app)
 /web/
+test/golden/failures/

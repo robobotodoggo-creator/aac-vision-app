@@ -48,6 +48,7 @@
 - [x] Harden SharedPreferences and cloud API JSON parsing against corrupted data — try-catch with fallback defaults prevents startup crash from corrupted prefs; explicit null/bounds checks in cloud response parsing (completed 2026-05-04)
 
 ## DONE
+- [x] Fix golden tests broken by host rendering drift — tolerant comparator (≤0.5% diff) in test/golden/flutter_test_config.dart (discovered + fixed 2026-12-19)
 - [x] Project scaffold and dependency setup
 - [x] AAC symbol model and default symbols (56 symbols, 7 categories)
 - [x] Symbol grid with category tabs
