@@ -1528,3 +1528,13 @@
 **Learned:** Pixel-exact goldens are brittle across host environment updates; a small tolerance keeps them useful without manual re-baselining. `flutter analyze` alone would not have caught this — shift check-ins should also run `flutter test`.
 **Blocked:** No HIGH backlog items. Remaining work needs a physical device.
 **Next:** Device testing; or Dave adds new backlog items. Cron-disable request in URGENT.md still stands.
+
+## 2026-12-19 — Claude Opus 5.5
+**Task:** Shift check-in
+**Done:**
+- `flutter analyze` clean; `flutter test` 76/76 pass (golden tolerance fix holding)
+- No HIGH backlog items open, so no code work done
+- Retried push: still 403 (credentials are `elliott2081`). Now 3 commits ahead of origin.
+**Learned:** Nothing new.
+**Blocked:** GitHub push credentials (needs Dave). Remaining backlog items need a physical device.
+**Next:** Dave fixes git credentials and pushes; device testing; or new backlog items.
