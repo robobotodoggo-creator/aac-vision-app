@@ -67,4 +67,4 @@ Samsung Galaxy Tab S10+ (12.4" display, Android, Dimensity 9300+)
 But should work on any Android 6.0+ device (minSdk 23).
 
 ## Git
-- All changes committed and pushed to main
+- **BLOCKER (2026-12-19): push to GitHub failed (403).** Cached git credentials belong to `elliott2081`, which lacks access to robobotodoggo-creator/aac-vision-app. Commits are on local `main`, unpushed. Dave needs to fix credentials (e.g. `gh auth login` as robobotodoggo-creator) and run `git push origin main`.
