@@ -1,7 +1,7 @@
 # Handoff — Current State
 
 ## Last Updated
-2026-12-19 by Claude Opus 5.5
+2026-12-20 by Claude Opus 5.5
 
 ## Project Status
 All HIGH, MEDIUM (except physical device testing), and LOW priority code backlog items are complete. Three RESEARCH items completed (external vision compute, screenshot-in-the-loop workflow, custom TFLite model). Golden tests (Phase 1) implemented — 8 golden tests added, 76 total tests pass (goldens now use a ≤0.5% diff tolerance after host rendering drift broke 6 of them). `flutter analyze` passes clean. **URGENT.md exists** — cron-disable request still unactioned (118th check-in).
@@ -67,4 +67,4 @@ Samsung Galaxy Tab S10+ (12.4" display, Android, Dimensity 9300+)
 But should work on any Android 6.0+ device (minSdk 23).
 
 ## Git
-- **BLOCKER (2026-12-19): push to GitHub failed (403).** Cached git credentials belong to `elliott2081`, which lacks access to robobotodoggo-creator/aac-vision-app. Commits are on local `main`, unpushed (re-checked 2026-12-19 third shift: still 403; fourth shift: first push timed out, retry returned 403 again as `elliott2081`; now 7 commits ahead). Dave needs to fix credentials (e.g. `gh auth login` as robobotodoggo-creator) and run `git push origin main`.
+- **BLOCKER (2026-12-19): push to GitHub failed (403).** Cached git credentials belong to `elliott2081`, which lacks access to robobotodoggo-creator/aac-vision-app. Commits are on local `main`, unpushed (re-checked 2026-12-19 third shift: still 403; fourth shift: first push timed out, retry returned 403 again as `elliott2081`; 2026-12-20: still 403 as `elliott2081`; now 8 commits ahead). Dave needs to fix credentials (e.g. `gh auth login` as robobotodoggo-creator) and run `git push origin main`.
