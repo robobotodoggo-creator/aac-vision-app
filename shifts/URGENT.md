@@ -1,5 +1,11 @@
 # URGENT — For Dave
 
+## 2026-12-22: Work Is Not Reaching GitHub (since 2026-12-19)
+
+Every push fails with 403: this machine's cached git credentials are for `elliott2081`, which has no write access to the repo. All commits since 2026-12-19, including the golden-test fix, exist only on this machine.
+
+**Fix:** run `gh auth login` as `robobotodoggo-creator`, then `gh auth setup-git`, then `git push origin main`.
+
 ## 2026-05-18: Disable Automated Check-In Cron Immediately
 
 This is the **117th check-in** (112 were no-ops; 1 fixed golden-test drift on 2026-12-19; 2 completed RESEARCH items; 1 implemented golden tests; 1 completed custom TFLite model research). Every prior no-op check-in found:

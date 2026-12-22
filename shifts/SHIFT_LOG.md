@@ -1628,3 +1628,14 @@
 **Learned:** Nothing new.
 **Blocked:** GitHub push credentials (needs Dave). Remaining backlog items need a physical device.
 **Next:** Dave fixes git credentials and pushes; device testing; or new backlog items.
+
+## 2026-12-22 — Claude Opus 5.6
+**Task:** Shift check-in
+**Done:**
+- `flutter analyze` clean; `flutter test` 76/76 pass
+- No HIGH backlog items open, so no code work done; BACKLOG.md unchanged
+- Retried push: still 403 as `elliott2081`
+- Added the push blocker to URGENT.md (it was only in HANDOFF.md) and condensed the HANDOFF.md Git section
+**Learned:** Nothing new.
+**Blocked:** GitHub push credentials (needs Dave). Remaining backlog items need a physical device.
+**Next:** Dave fixes git credentials and pushes; device testing; or new backlog items.
