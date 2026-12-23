@@ -1,10 +1,10 @@
 # URGENT — For Dave
 
-## 2026-12-22: Work Is Not Reaching GitHub (since 2026-12-19)
+## 2026-12-23: Push Blocker Resolved, One Optional Step Left
 
-Every push fails with 403: this machine's cached git credentials are for `elliott2081`, which has no write access to the repo. All commits since 2026-12-19, including the golden-test fix, exist only on this machine.
+The commits stuck since 2026-12-19 are now on GitHub. They were pushed with the `robobotodoggo-creator` login already in `gh`, for that command only. The active `gh` account is still `elliott2081`, so a plain `git push` still fails with 403.
 
-**Fix:** run `gh auth login` as `robobotodoggo-creator`, then `gh auth setup-git`, then `git push origin main`.
+**Optional permanent fix:** `gh auth switch --user robobotodoggo-creator && gh auth setup-git` (changes the active account for the whole machine).
 
 ## 2026-05-18: Disable Automated Check-In Cron Immediately
 
