@@ -1,5 +1,11 @@
 # URGENT — For Dave
 
+## 2026-12-25: Xcode License Needs Accepting
+
+Plain `git` and `flutter` now fail on this Mac with "You have not agreed to the Xcode license agreements". This probably affects your other projects too.
+
+**Fix:** run `sudo xcodebuild -license` in Terminal and review the agreement. Agents have not accepted it for you; shifts are using the Command Line Tools per command in the meantime (see HANDOFF.md).
+
 ## 2026-12-23: Push Blocker Resolved, One Optional Step Left
 
 The commits stuck since 2026-12-19 are now on GitHub. They were pushed with the `robobotodoggo-creator` login already in `gh`, for that command only. The active `gh` account is still `elliott2081`, so a plain `git push` still fails with 403.

@@ -1779,3 +1779,16 @@
 **Learned:** Nothing new.
 **Blocked:** Remaining backlog items need a physical device.
 **Next:** Dave disables the cron (see URGENT.md); device testing; or new backlog items.
+
+## 2026-12-25 17:00 — Claude Opus 5.6
+**Task:** Shift check-in; work around Xcode license error
+**Done:**
+- Plain `git` and `flutter` failed: Xcode license not accepted. Used `DEVELOPER_DIR=/Library/Developer/CommandLineTools` per command; license and system settings left alone
+- With that set, `flutter analyze` clean; `flutter test` 76/76 pass
+- No HIGH backlog items open, so no code work done; BACKLOG.md unchanged
+- Checked `adb devices`: no Android device connected
+- Added the license issue to URGENT.md and the workaround to HANDOFF.md
+- Pushing with the per-command workaround documented in HANDOFF.md
+**Learned:** The license error blocks both `git` and `flutter`, but the installed Command Line Tools are unaffected.
+**Blocked:** Xcode license (needs Dave; workaround in place). Remaining backlog items need a physical device.
+**Next:** Dave accepts the Xcode license and disables the cron (see URGENT.md); device testing; or new backlog items.
