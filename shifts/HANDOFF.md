@@ -1,10 +1,10 @@
 # Handoff — Current State
 
 ## Last Updated
-2026-12-24 by Claude Opus 5.6
+2026-12-25 by Claude Opus 5.6
 
 ## Project Status
-All HIGH, MEDIUM (except physical device testing), and LOW priority code backlog items are complete. Three RESEARCH items completed (external vision compute, screenshot-in-the-loop workflow, custom TFLite model). Golden tests (Phase 1) implemented — 8 golden tests added, 76 total tests pass (goldens now use a ≤0.5% diff tolerance after host rendering drift broke 6 of them). `flutter analyze` passes clean. **URGENT.md exists** — cron-disable request still unactioned (136th check-in).
+All HIGH, MEDIUM (except physical device testing), and LOW priority code backlog items are complete. Three RESEARCH items completed (external vision compute, screenshot-in-the-loop workflow, custom TFLite model). Golden tests (Phase 1) implemented — 8 golden tests added, 76 total tests pass (goldens now use a ≤0.5% diff tolerance after host rendering drift broke 6 of them). `flutter analyze` passes clean. **URGENT.md exists** — cron-disable request still unactioned (137th check-in).
 
 ## What's Working
 - Full project structure with models, services, screens, widgets
@@ -49,7 +49,7 @@ All HIGH, MEDIUM (except physical device testing), and LOW priority code backlog
 - **Custom AAC-trained TFLite vision model** (`docs/research/custom-tflite-model.md`) — Cataloged 500 AAC-relevant object classes across 11 domains. ML Kit's default ~400-class model only has ~50 classes useful for AAC (10%). OpenImages V7 covers ~120 of the 500 target classes; ~330 need new data collection. Recommended architecture: EfficientNet-Lite0 INT8 (~5 MB, ~6.5 ms CPU latency). Integration is a ~10-line change in vision_service.dart. Per-user personalization feasible via frozen-base + trainable-head architecture. Blocking constraint: dataset curation for AAC-specific classes (mobility aids, therapy tools, communication devices).
 
 ## What Needs Attention Next
-1. **DISABLE THE CRON** — See shifts/URGENT.md. 136 check-ins and counting.
+1. **DISABLE THE CRON** — See shifts/URGENT.md. 137 check-ins and counting.
 2. **Device testing** — Need to test on actual Samsung Galaxy Tab S10+ or any Android device
 3. **Java runtime** — APK builds require Java; not installed on current dev machine
 4. **Remaining RESEARCH items** — Kotlin rewrite feasibility, device benchmarks (both need hardware)
